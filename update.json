@@ -1,7 +1,7 @@
 {
   "versionCode": 2,
   "versionName": "0.1.1",
-  "apk": "https://github.com/CN-Miaos/miaoying-mobile/releases/download/v0.1.1/miaoying-v0.1.1.apk",
+  "apk": "https://github.com/CN-Miaos/miaoying-mobile/releases/latest/download/miaoying-v0.1.1.apk",
   "url": "https://share.feijipan.com/s/5KxQO0Qv",
   "notes": "1. 下载支持后台运行（前台服务）+ 断点续传\n2. 卡顿自动换源、DLNA 投屏可遥控\n3. 演员/导演可点搜索、搜索联想、错误日志"
 }
